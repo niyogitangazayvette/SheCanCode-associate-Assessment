@@ -1,0 +1,11 @@
+# IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# Build files
+target/
+
+# OS files
+.DS_Store
